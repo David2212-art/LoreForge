@@ -1,0 +1,15 @@
+{
+  "name": "loreforge",
+  "version": "1.0.0",
+  "description": "LoreForge - CROO provider agent that turns a character idea into a full lore profile",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@croo-network/sdk": "0.2.1"
+  }
+}
